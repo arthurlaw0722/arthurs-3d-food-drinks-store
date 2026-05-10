@@ -1,0 +1,234 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+  <title>About - Arthur's 3D Food & Drink Store</title>
+
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+
+<body>
+  <header class="site-header">
+    <div class="logo">Arthur's 3D Food & Drink Store</div>
+
+    <nav>
+      <a href="index.html">Home</a>
+      <a href="about-me.html">About</a>
+      <a href="references-page.html">References</a>
+    </nav>
+  </header>
+
+  <main class="about-page">
+    <section class="about-card">
+      <h1>About This 3D Application</h1>
+
+      <p>
+        Arthur's 3D Food & Drink Store is an interactive 3D web application
+        designed around a food stall theme. The project presents four handmade
+        3D models: Salmon Sushi, Sprite, Egg Tart and Hong Kong Style Pineapple Bun.
+        The aim of the application is to allow users to explore food and drink
+        products in a web-based 3D environment.
+      </p>
+    </section>
+
+    <section class="about-card">
+      <h2>Project Theme and Design Choices</h2>
+
+      <p>
+        I chose a food and drink store theme because it allowed me to combine
+        different types of products within one consistent visual concept. The
+        website uses a warm colour palette, a red and cream food stall awning,
+        a wooden counter and a stall sign to create the feeling of a small
+        street food stall. The theme was designed as an original food and drink
+        store rather than reusing the lab brand or layout, so the final application 
+        has its own visual identity.
+      </p>
+
+      <p>
+        The layout was designed to separate the 3D model viewer from the control
+        panel. The left side of the page focuses on the 3D product display, while
+        the right side provides clear buttons for selecting models and controlling
+        the scene. This improves usability because users can easily understand
+        how to interact with the application.
+      </p>
+    </section>
+
+    <section class="about-card">
+      <h2>3D Model Development</h2>
+
+      <p>
+        The 3D models were created in Blender and exported as glTF binary
+        files (.glb) for use in the web application. The original Blender files
+        are also included in the project folder as evidence of the modelling work.
+      </p>
+
+      <ul>
+        <li>
+          <strong>Salmon Sushi:</strong> modelled using separate rice and salmon
+          components, with textured materials to show the rice surface and salmon topping.
+        </li>
+        <li>
+          <strong>Sprite:</strong> Sprite: modelled as a drink can with a cylindrical body,
+          top detail and a Sprite can label texture, which is credited in the References page.
+        </li>
+        <li>
+          <strong>Egg Tart:</strong> modelled with a pastry cup and glossy custard
+          surface to represent a Hong Kong bakery dessert.
+        </li>
+        <li>
+          <strong>Hong Kong Style Pineapple Bun:</strong> modelled as a bakery bun
+          with a golden crust and butter filling.
+        </li>
+      </ul>
+
+      <p>
+        During development, I adjusted the export settings to avoid including
+        Blender lights and cameras in the final .glb files. This allowed the
+        website lighting system to control the appearance of the models more
+        consistently.
+      </p>
+
+      <p>
+        I also used texture baking for the Egg Tart, Hong Kong Style Pineapple Bun and
+        Salmon Sushi models. This was necessary because some Blender material details
+        did not transfer correctly during the first glTF export. For example, the sushi
+        rice lost its surface pattern, some colours did not appear correctly, and the
+        pineapple bun shape and surface detail did not display as expected in the browser.
+        Baking helped convert these visual details into image-based textures that could
+        be displayed more reliably in the Three.js web viewer.
+      </p>
+
+      <p>
+        Both the original Blender files and the web-export versions are included in the
+        project folder. The original files show the initial modelling and material work,
+        while the baked/export versions show the adjusted versions used to create the
+        final .glb files for the website.
+      </p>
+    </section>
+
+    <section class="about-card">
+      <h2>Web Technologies Used</h2>
+
+      <p>
+        The website was built using HTML, CSS and JavaScript. Three.js was used
+        to load and display the 3D models in the browser. The product information
+        is stored in a JSON file, which allows the application to update the model
+        name, description and model path when the user selects a different product.
+      </p>
+
+      <ul>
+        <li><strong>HTML:</strong> used to structure the web pages and user interface.</li>
+        <li><strong>CSS:</strong> used for the visual design, responsive layout and food stall theme.</li>
+        <li><strong>JavaScript:</strong> used to control model loading, interaction, lighting and animation.</li>
+        <li><strong>Three.js:</strong> used to display and manipulate the 3D models in the browser.</li>
+        <li><strong>JSON:</strong> used to store product data and support content swapping.</li>
+      </ul>
+    </section>
+
+    <section class="about-card">
+      <h2>Interactive Features</h2>
+
+      <p>
+        The application includes several interactive controls that allow the user
+        to explore the models and change the 3D scene.
+      </p>
+
+      <ul>
+        <li>Product selection buttons for switching between the four 3D models.</li>
+        <li>Start and stop rotation controls for model animation.</li>
+        <li>Wireframe mode for inspecting the model geometry.</li>
+        <li>Normal, dim and warm store lighting modes.</li>
+        <li>Front, top and close-up camera views.</li>
+        <li>Reset view button to reset the camera, model rotation and wireframe mode.</li>
+        <li>The Play Product Animation button triggers a simple product-specific animation for each model.</li>
+        <li>The Play Complex Animation button triggers a second, more advanced animation for each model, including slide-in serving movement for the sushi, drop-in movement for the Sprite can, close-up display movement for the egg tart and rise-and-return butter reveal movement for the pineapple bun.</li>
+      </ul>
+    </section>
+
+    <section class="about-card">
+      <h2>Deeper Understanding</h2>
+
+      <p>
+        This project extends beyond a basic model viewer by using a themed food
+        stall interface, JSON-driven product data, multiple lighting modes, camera
+        controls and model-specific animations. The use of JavaScript allows the
+        website to dynamically update the displayed model and its description
+        without needing separate pages for each object.
+      </p>
+
+      <p>
+        I also refined the lighting and material settings to make the models more
+        suitable for a web-based 3D environment. Some Blender materials appeared
+        differently after export, so I adjusted the scene lighting, model materials
+        and export settings to improve the final result in the browser.
+      </p>
+
+      <p>
+        The baking process also improved my understanding of the difference between
+        Blender procedural materials and real-time web rendering. Instead of relying only
+        on Blender shader nodes, selected details were baked into textures so they could
+        be displayed more consistently in the browser.
+      </p>
+    </section>
+
+    <section class="about-card">
+      <h2>Accessibility and Usability</h2>
+
+      <p>
+        The interface uses clear button labels so users can understand each control.
+        The layout is responsive, meaning the viewer and control panel can stack on
+        smaller screens. The colour contrast between the dark buttons and light
+        background also helps make the controls easier to read.
+      </p>
+    </section>
+
+    <section class="about-card">
+      <h2>Testing</h2>
+
+      <p>
+        The application was tested using Live Server in Visual Studio Code and viewed
+        in a web browser. Testing focused on checking that the models loaded correctly,
+        the product buttons switched models, the lighting buttons worked independently,
+        the wireframe mode could be turned on and reset, and the camera buttons moved
+        to the correct views.
+      </p>
+
+      <ul>
+        <li>Tested all four product selection buttons.</li>
+        <li>Tested model rotation and stop rotation controls.</li>
+        <li>Tested the Play Product Animation and Play Complex Animation buttons for all four models.</li>
+        <li>Tested wireframe mode and confirmed Reset View turns wireframe off.</li>
+        <li>Tested normal, dim and warm lighting modes separately.</li>
+        <li>Tested front, top and close-up camera views.</li>
+        <li>Tested the layout after changing the browser window size.</li>
+        <li>Tested the website on a Mac using the Windows laptop's local network IP address.</li>
+        <li>Tested the website on an iPhone using the same local Wi-Fi network to check responsiveness and navigation.</li>
+        <li>Tested the responsive layout by shrinking the browser window. The food stall viewer, 3D canvas, stall banner, awning, wooden counter and control panel were adjusted using CSS media queries so the page remained usable on smaller screens.</li>
+        <li>Adjusted the mobile version of the wooden counter so it displayed correctly on iPhone without covering the 3D models.</li>
+      </ul>
+
+      <p>
+        Cross-device testing confirmed that the layout, navigation links, 3D model viewer
+        and interaction buttons worked correctly on different screen sizes.
+      </p>
+
+      <p>
+        Several issues were fixed during testing, including model export problems,
+        materials appearing differently in the browser compared with Blender, lighting
+        being too bright or too dark, and Reset View not originally resetting the
+        wireframe state. Texture baking was used for selected models to preserve visual
+        details that were lost during the initial export process.
+      </p>
+
+      <p>
+        A responsive layout issue was also fixed during testing. When the browser window
+        was reduced in size, the food stall background and 3D canvas did not originally
+        resize correctly. This was improved by adjusting the canvas sizing and adding
+        CSS media queries for smaller screen widths.
+      </p>
+    </section>
+  </main>
+</body>
+</html>

@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+  <title>Arthur's 3D Food & Drink Store</title>
+
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+
+<body>
+  <header class="site-header">
+    <div class="logo">Arthur's 3D Food & Drink Store</div>
+    <nav>
+      <a href="index.html">Home</a>
+      <a href="about-me.html">About</a>
+      <a href="references-page.html">References</a>
+    </nav>
+  </header>
+
+  <main class="app-layout">
+    <section class="viewer-section">
+      <h1>Interactive 3D Store</h1>
+      <p>Select a food or drink model and interact with it in 3D.</p>
+
+    <div id="scene-container">
+      <div class="stall-top-banner">Arthur's Food and Drinks Stall</div>
+      <div class="stall-awning"></div>
+      <div class="stall-table"></div>
+    </div>
+    </section>
+
+    <section class="control-panel">
+      <h2>Product Menu</h2>
+
+      <div class="button-group">
+        <button id="sushiBtn">Salmon Sushi</button>
+        <button id="spriteBtn">Sprite</button>
+        <button id="eggTartBtn">Egg Tart</button>
+        <button id="bunBtn">Hong Kong Style Pineapple Bun</button>
+      </div>
+
+      <h2>Model Controls</h2>
+
+      <div class="button-group">
+        <button id="rotateBtn">Start Rotation</button>
+        <button id="stopRotateBtn">Stop Rotation</button>
+        <button id="wireframeBtn">Wireframe</button>
+      </div>
+
+      <h2>Lighting</h2>
+
+      <div class="button-group">
+        <button id="normalLightBtn">Normal Light</button>
+        <button id="dimLightBtn">Dim Light</button>
+        <button id="warmLightBtn">Warm Store Light</button>
+      </div>
+
+      <h2>Camera Views</h2>
+
+      <div class="button-group">
+        <button id="frontViewBtn">Front View</button>
+        <button id="topViewBtn">Top View</button>
+        <button id="closeViewBtn">Close-up View</button>
+        <button id="resetBtn">Reset View</button>
+      </div>
+
+      <h2>Special Action</h2>
+
+      <div class="button-group">
+        <button id="specialBtn">Play Product Animation</button>
+        <button id="complexBtn">Play Complex Animation</button>
+      </div>
+
+      <div class="product-info">
+        <h3 id="productName">Salmon Sushi</h3>
+        <p id="productDescription">
+          A handmade 3D salmon sushi model with rice texture and salmon topping.
+        </p>
+      </div>
+    </section>
+  </main>
+
+  <script type="importmap">
+{
+  "imports": {
+    "three": "https://unpkg.com/three@0.160.0/build/three.module.js",
+    "three/addons/": "https://unpkg.com/three@0.160.0/examples/jsm/"
+  }
+}
+</script>
+
+<script type="module" src="js/app.js"></script>
+</body>
+</html>

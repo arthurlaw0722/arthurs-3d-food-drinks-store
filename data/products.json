@@ -1,0 +1,30 @@
+[
+  {
+    "id": "sushi",
+    "name": "Salmon Sushi",
+    "model": "models/salmon_sushi.glb",
+    "description": "A handmade 3D salmon sushi model with rice texture and salmon topping.",
+    "animation": "lift"
+  },
+  {
+    "id": "sprite",
+    "name": "Sprite",
+    "model": "models/sprite.glb",
+    "description": "A branded drink can model with metallic material, can top detail and label texture.",
+    "animation": "shake"
+  },
+  {
+    "id": "eggTart",
+    "name": "Egg Tart",
+    "model": "models/egg_tart.glb",
+    "description": "A Hong Kong style egg tart with glossy custard and layered pastry detail.",
+    "animation": "bounce"
+  },
+  {
+    "id": "pineappleBun",
+    "name": "Hong Kong Style Pineapple Bun",
+    "model": "models/hk_style_pineapple_bun.glb",
+    "description": "A classic Hong Kong bakery bun with a golden crust and butter filling.",
+    "animation": "butterReveal"
+  }
+]
